@@ -1,0 +1,24 @@
+##Installation
+
+Install the library by downloading [the source](https://github.com/LiamPa/betfairlightweight/archive/master.zip), navigate in the terminal to the folder containing **betfairlightweight** and then run:
+
+`
+python setup.py install
+`
+
+If you want to install to anaconda run the following:
+
+`
+python setupconda.py install
+`
+
+##Application Key
+
+Application keys are required from [betfair](http://docs.developer.betfair.com/docs/display/1smk3cen4v3lu3yomq5qye0ni/Application+Keys), these can be provided to the client or added to your .bashprofile:
+
+`
+export username = "appkey"
+`
+
+##Certificates
+Certificate files are also required from [betfair](http://docs.developer.betfair.com/docs/display/1smk3cen4v3lu3yomq5qye0ni/Non-Interactive+%28bot%29+login), these need to be placed in /certs in order for the client to find them.
