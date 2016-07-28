@@ -21,4 +21,4 @@ export username = "appkey"
 `
 
 ##Certificates
-Certificate files are also required from [betfair](http://docs.developer.betfair.com/docs/display/1smk3cen4v3lu3yomq5qye0ni/Non-Interactive+%28bot%29+login), these need to be placed in /certs in order for APIClient to find them.
+Certificate files are also required from [betfair](http://docs.developer.betfair.com/docs/display/1smk3cen4v3lu3yomq5qye0ni/Non-Interactive+%28bot%29+login), the directory can be provided to the client or they need to be placed in /certs.
