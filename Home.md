@@ -1,7 +1,7 @@
-#Welcome to the betfairlightweight wiki!
+# Welcome to the betfairlightweight wiki!
 
-* [Setup](https://github.com/LiamPa/betfairlightweight/wiki/Setup)
-* APIClient
-* Endpoints
-* Resources
-* Exceptions
+## [APIClient](https://github.com/LiamPa/betfairlightweight/wiki/APIClient)
+## [Resources](https://github.com/LiamPa/betfairlightweight/wiki/Resources)
+## Exceptions
+## Tutorial
+## [Setup](https://github.com/LiamPa/betfairlightweight/wiki/Setup)
