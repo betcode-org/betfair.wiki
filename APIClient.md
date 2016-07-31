@@ -3,7 +3,7 @@
 >### betfairlightweight.APIClient(username, password, app_key, certs, locale)
 
 
-### Parameters:
+**Parameters:**
 * **username** : Betfair username
 * **password** : Betfair password
 * **app_key** : Betfair application key
