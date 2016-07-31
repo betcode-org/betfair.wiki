@@ -287,3 +287,19 @@ Sends a replace orders request.
 **Returns:** ReplaceOrders object
 
 **Return Type:** resources.ReplaceOrders
+
+## Accounts
+
+>### APIClient.betting.?(params, session)
+
+Sends a ? request.
+
+**Parameters:**
+* **params** : (dict) filter
+* **session** : (optional) Requests.session
+
+**Returns:** List of ? objects
+
+**Return Type:** resources.?   
+
+--
