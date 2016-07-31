@@ -7,8 +7,10 @@
 * **username** : Betfair username
 * **password** : Betfair password
 * **app_key** : Betfair application key
-* **certs** : Betfair certificates
-* **locale** : Used for identity and api urls
+* **certs** : Directory for Betfair certificates, defaults to /certs/ if not provided
+* **locale** : Used for identity and api urls, defaults to UK Identity URL and Global exchange API URL
+  *  Identity: _UK, spain, italy, romania, w_con, europe_
+  *  API: _Global, Australia_
 
 **Returns:** APIClient object
 
@@ -76,7 +78,7 @@ Sends a event type request.
 
 **Returns:** List of EventTypeResult objects
 
-**Return Type:** resources.EventTypeResult   
+**Return Type:** [resources.EventTypeResult](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourceseventtyperesult)   
 
 --
 
@@ -90,7 +92,7 @@ Sends a competitions request.
 
 **Returns:** List of CompetitionResult objects
 
-**Return Type:** resources.CompetitionResult  
+**Return Type:** [resources.CompetitionResult](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcescompetitionresult)    
 
 --
 
@@ -104,7 +106,7 @@ Sends a time range request.
 
 **Returns:** List of TimeRangeResult objects
 
-**Return Type:** resources.TimeRangeResult 
+**Return Type:** [resources.TimeRangeResult](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcestimerangeresult)    
 
 --
 
@@ -118,7 +120,7 @@ Sends a event request.
 
 **Returns:** List of EventResult objects
 
-**Return Type:** resources.EventResult  
+**Return Type:** [resources.EventResult](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourceseventresult)    
 
 --
 
@@ -132,7 +134,7 @@ Sends a market type request.
 
 **Returns:** List of MarketTypeResult objects
 
-**Return Type:** resources.MarketTypeResult 
+**Return Type:** [resources.MarketTypeResult](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesmarkettyperesult)    
 
 --
 
@@ -146,7 +148,7 @@ Sends a countries request.
 
 **Returns:** List of CountryResult objects
 
-**Return Type:** resources.CountryResult  
+**Return Type:** [resources.CountryResult](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcescountryresult)    
 
 --
 
@@ -160,7 +162,7 @@ Sends a venue request.
 
 **Returns:** List of VenueResult objects
 
-**Return Type:** resources.VenueResult   
+**Return Type:** [resources.VenueResult](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesvenueresult)      
 
 --
 
@@ -174,7 +176,7 @@ Sends a market catalogue request.
 
 **Returns:** List of MarketCatalogue objects
 
-**Return Type:** resources.MarketCatalogue    
+**Return Type:** [resources.MarketCatalogue](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesmarketcatalogue)      
 
 --
 
@@ -188,7 +190,7 @@ Sends a market book request.
 
 **Returns:** List of MarketBook objects
 
-**Return Type:** resources.MarketBook   
+**Return Type:** [resources.MarketBook](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesmarketbook)    
 
 --
 
@@ -202,7 +204,7 @@ Sends a current orders request.
 
 **Returns:** CurrentOrders object
 
-**Return Type:** resources.CurrentOrders
+**Return Type:** [resources.CurrentOrders](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcescurrentorders)   
 
 --
 
@@ -216,7 +218,7 @@ Sends a cleared orders request.
 
 **Returns:** ClearedOrders object
 
-**Return Type:** resources.ClearedOrders  
+**Return Type:** [resources.ClearedOrders](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesclearedorders)     
 
 --
 
@@ -230,7 +232,7 @@ Sends a market profit and loss request.
 
 **Returns:** MarketProfitLoss object
 
-**Return Type:** resources.MarketProfitLoss   
+**Return Type:** [resources.MarketProfitLoss](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesmarketprofitloss)    
 
 --
 
@@ -244,7 +246,7 @@ Sends a place orders request.
 
 **Returns:** PlaceOrders object
 
-**Return Type:** resources.PlaceOrders  
+**Return Type:** [resources.PlaceOrders](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesplaceorders)     
 
 --
 
@@ -258,7 +260,7 @@ Sends a cancel orders request.
 
 **Returns:** CancelOrders object
 
-**Return Type:** resources.CancelOrders   
+**Return Type:** [resources.CancelOrders](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcescancelorders)      
 
 --
 
@@ -272,7 +274,7 @@ Sends a update orders request.
 
 **Returns:** UpdateOrders object
 
-**Return Type:** resources.UpdateOrders    
+**Return Type:** [resources.UpdateOrders](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesupdateorders)      
 
 --
 
@@ -286,7 +288,7 @@ Sends a replace orders request.
 
 **Returns:** ReplaceOrders object
 
-**Return Type:** resources.ReplaceOrders
+**Return Type:** [resources.ReplaceOrders](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesreplaceorders)   
 
 ## Account
 
