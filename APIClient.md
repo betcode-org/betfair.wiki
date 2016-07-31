@@ -71,7 +71,7 @@ Sends a logout request.
 Sends a event type request.
 
 **Parameters:**
-* **params** : json filter dictionary
+* **params** : (dict) filter
 * **session** : (optional) Requests.session
 
 **Returns:** List of EventTypeResult objects
@@ -85,7 +85,7 @@ Sends a event type request.
 Sends a competitions request.
 
 **Parameters:**
-* **params** : json filter dictionary
+* **params** : (dict) filter
 * **session** : (optional) Requests.session
 
 **Returns:** List of CompetitionResult objects
@@ -99,7 +99,7 @@ Sends a competitions request.
 Sends a time range request.
 
 **Parameters:**
-* **params** : json filter dictionary
+* **params** : (dict) filter
 * **session** : (optional) Requests.session
 
 **Returns:** List of TimeRangeResult objects
@@ -113,7 +113,7 @@ Sends a time range request.
 Sends a event request.
 
 **Parameters:**
-* **params** : json filter dictionary
+* **params** : (dict) filter
 * **session** : (optional) Requests.session
 
 **Returns:** List of EventResult objects
@@ -127,7 +127,7 @@ Sends a event request.
 Sends a market type request.
 
 **Parameters:**
-* **params** : json filter dictionary
+* **params** : (dict) filter
 * **session** : (optional) Requests.session
 
 **Returns:** List of MarketTypeResult objects
@@ -141,7 +141,7 @@ Sends a market type request.
 Sends a countries request.
 
 **Parameters:**
-* **params** : json filter dictionary
+* **params** : (dict) filter
 * **session** : (optional) Requests.session
 
 **Returns:** List of CountryResult objects
@@ -155,7 +155,7 @@ Sends a countries request.
 Sends a venue request.
 
 **Parameters:**
-* **params** : json filter dictionary
+* **params** : (dict) filter
 * **session** : (optional) Requests.session
 
 **Returns:** List of VenueResult objects
@@ -169,7 +169,7 @@ Sends a venue request.
 Sends a market catalogue request.
 
 **Parameters:**
-* **params** : json filter dictionary
+* **params** : (dict) filter
 * **session** : (optional) Requests.session
 
 **Returns:** List of MarketCatalogue objects
@@ -183,7 +183,7 @@ Sends a market catalogue request.
 Sends a market book request.
 
 **Parameters:**
-* **params** : json filter dictionary
+* **params** : (dict) filter
 * **session** : (optional) Requests.session
 
 **Returns:** List of MarketBook objects
@@ -197,7 +197,7 @@ Sends a market book request.
 Sends a current orders request.
 
 **Parameters:**
-* **params** : json filter dictionary
+* **params** : (dict) filter
 * **session** : (optional) Requests.session
 
 **Returns:** CurrentOrders object
@@ -211,7 +211,7 @@ Sends a current orders request.
 Sends a cleared orders request.
 
 **Parameters:**
-* **params** : json filter dictionary
+* **params** : (dict) filter
 * **session** : (optional) Requests.session
 
 **Returns:** ClearedOrders object
@@ -225,7 +225,7 @@ Sends a cleared orders request.
 Sends a market profit and loss request.
 
 **Parameters:**
-* **params** : json filter dictionary
+* **params** : (dict) filter
 * **session** : (optional) Requests.session
 
 **Returns:** MarketProfitLoss object
@@ -239,7 +239,7 @@ Sends a market profit and loss request.
 Sends a place orders request.
 
 **Parameters:**
-* **params** : json filter dictionary
+* **params** : (dict) [request](http://docs.developer.betfair.com/docs/display/1smk3cen4v3lu3yomq5qye0ni/placeOrders)
 * **session** : (optional) Requests.session
 
 **Returns:** PlaceOrders object
@@ -253,7 +253,7 @@ Sends a place orders request.
 Sends a cancel orders request.
 
 **Parameters:**
-* **params** : json filter dictionary
+* **params** : (dict) [request](http://docs.developer.betfair.com/docs/display/1smk3cen4v3lu3yomq5qye0ni/cancelOrders)
 * **session** : (optional) Requests.session
 
 **Returns:** CancelOrders object
@@ -267,7 +267,7 @@ Sends a cancel orders request.
 Sends a update orders request.
 
 **Parameters:**
-* **params** : json filter dictionary
+* **params** : (dict) [request](http://docs.developer.betfair.com/docs/display/1smk3cen4v3lu3yomq5qye0ni/updateOrders)
 * **session** : (optional) Requests.session
 
 **Returns:** UpdateOrders object
@@ -281,7 +281,7 @@ Sends a update orders request.
 Sends a replace orders request.
 
 **Parameters:**
-* **params** : json filter dictionary
+* **params** : (dict) [request](http://docs.developer.betfair.com/docs/display/1smk3cen4v3lu3yomq5qye0ni/replaceOrders)
 * **session** : (optional) Requests.session
 
 **Returns:** ReplaceOrders object
