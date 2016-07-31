@@ -68,224 +68,222 @@ Sends a logout request.
 
 >### APIClient.betting.list_event_types(params, session)
 
-Sends a ?.
+Sends a event type request.
 
 **Parameters:**
 * **params** : json filter dictionary
 * **session** : (optional) Requests.session
 
-**Returns:** ?
+**Returns:** List of EventTypeResult objects
 
-**Return Type:** ?   
+**Return Type:** resources.EventTypeResult   
 
 --
 
 >### APIClient.betting.list_competitions(params, session)
 
-Sends a ?.
+Sends a competitions request.
 
 **Parameters:**
 * **params** : json filter dictionary
 * **session** : (optional) Requests.session
 
-**Returns:** ?
+**Returns:** List of CompetitionResult objects
 
-**Return Type:** ?   
+**Return Type:** resources.CompetitionResult  
 
 --
 
 >### APIClient.betting.list_time_ranges(params, session)
 
-Sends a ?.
+Sends a time range request.
 
 **Parameters:**
 * **params** : json filter dictionary
 * **session** : (optional) Requests.session
 
-**Returns:** ?
+**Returns:** List of TimeRangeResult objects
 
-**Return Type:** ?   
+**Return Type:** resources.TimeRangeResult 
 
 --
 
 >### APIClient.betting.list_events(params, session)
 
-Sends a ?.
+Sends a event request.
 
 **Parameters:**
 * **params** : json filter dictionary
 * **session** : (optional) Requests.session
 
-**Returns:** ?
+**Returns:** List of EventResult objects
 
-**Return Type:** ?   
+**Return Type:** resources.EventResult  
 
 --
 
 >### APIClient.betting.list_market_types(params, session)
 
-Sends a ?.
+Sends a market type request.
 
 **Parameters:**
 * **params** : json filter dictionary
 * **session** : (optional) Requests.session
 
-**Returns:** ?
+**Returns:** List of MarketTypeResult objects
 
-**Return Type:** ?   
+**Return Type:** resources.MarketTypeResult 
 
 --
 
 >### APIClient.betting.list_countries(params, session)
 
-Sends a ?.
+Sends a countries request.
 
 **Parameters:**
 * **params** : json filter dictionary
 * **session** : (optional) Requests.session
 
-**Returns:** ?
+**Returns:** List of CountryResult objects
 
-**Return Type:** ?   
+**Return Type:** resources.CountryResult  
 
 --
 
 >### APIClient.betting.list_venues(params, session)
 
-Sends a ?.
+Sends a venue request.
 
 **Parameters:**
 * **params** : json filter dictionary
 * **session** : (optional) Requests.session
 
-**Returns:** ?
+**Returns:** List of VenueResult objects
 
-**Return Type:** ?   
+**Return Type:** resources.VenueResult   
 
 --
 
 >### APIClient.betting.list_market_catalogue(params, session)
 
-Sends a ?.
+Sends a market catalogue request.
 
 **Parameters:**
 * **params** : json filter dictionary
 * **session** : (optional) Requests.session
 
-**Returns:** ?
+**Returns:** List of MarketCatalogue objects
 
-**Return Type:** ?   
+**Return Type:** resources.MarketCatalogue    
 
 --
 
 >### APIClient.betting.list_market_book(params, session)
 
-Sends a ?.
+Sends a market book request.
 
 **Parameters:**
 * **params** : json filter dictionary
 * **session** : (optional) Requests.session
 
-**Returns:** ?
+**Returns:** List of MarketBook objects
 
-**Return Type:** ?   
+**Return Type:** resources.MarketBook   
 
 --
 
 >### APIClient.betting.list_current_orders(params, session)
 
-Sends a ?.
+Sends a current orders request.
 
 **Parameters:**
 * **params** : json filter dictionary
 * **session** : (optional) Requests.session
 
-**Returns:** ?
+**Returns:** CurrentOrders object
 
-**Return Type:** ?   
+**Return Type:** resources.CurrentOrders
 
 --
 
 >### APIClient.betting.list_cleared_orders(params, session)
 
-Sends a ?.
+Sends a cleared orders request.
 
 **Parameters:**
 * **params** : json filter dictionary
 * **session** : (optional) Requests.session
 
-**Returns:** ?
+**Returns:** ClearedOrders object
 
-**Return Type:** ?   
+**Return Type:** resources.ClearedOrders  
 
 --
 
 >### APIClient.betting.list_market_profit_and_loss(params, session)
 
-Sends a ?.
+Sends a market profit and loss request.
 
 **Parameters:**
 * **params** : json filter dictionary
 * **session** : (optional) Requests.session
 
-**Returns:** ?
+**Returns:** MarketProfitLoss object
 
-**Return Type:** ?   
+**Return Type:** resources.MarketProfitLoss   
 
 --
 
 >### APIClient.betting.place_orders(params, session)
 
-Sends a ?.
+Sends a place orders request.
 
 **Parameters:**
 * **params** : json filter dictionary
 * **session** : (optional) Requests.session
 
-**Returns:** ?
+**Returns:** PlaceOrders object
 
-**Return Type:** ?   
+**Return Type:** resources.PlaceOrders  
 
 --
 
 >### APIClient.betting.cancel_orders(params, session)
 
-Sends a ?.
+Sends a cancel orders request.
 
 **Parameters:**
 * **params** : json filter dictionary
 * **session** : (optional) Requests.session
 
-**Returns:** ?
+**Returns:** CancelOrders object
 
-**Return Type:** ?   
+**Return Type:** resources.CancelOrders   
 
 --
 
 >### APIClient.betting.update_orders(params, session)
 
-Sends a ?.
+Sends a update orders request.
 
 **Parameters:**
 * **params** : json filter dictionary
 * **session** : (optional) Requests.session
 
-**Returns:** ?
+**Returns:** UpdateOrders object
 
-**Return Type:** ?   
+**Return Type:** resources.UpdateOrders    
 
 --
 
 >### APIClient.betting.replace_orders(params, session)
 
-Sends a ?.
+Sends a replace orders request.
 
 **Parameters:**
 * **params** : json filter dictionary
 * **session** : (optional) Requests.session
 
-**Returns:** ?
+**Returns:** ReplaceOrders object
 
-**Return Type:** ?   
-
---
+**Return Type:** resources.ReplaceOrders
