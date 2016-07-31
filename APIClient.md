@@ -22,28 +22,31 @@ betfairlightweight.APIClient(username, password, app_key, certs, locale)
 
 ***
 
-### APIClient.login()
-Sends a login request
+### APIClient.login(session)
+Sends a login request.
 
-**Parameters:** /
+**Parameters:** 
+* **session** : (optional) Requests.session
 
 **Returns:** _{'loginStatus': 'SUCCESS', 'sessionToken': 'abcdefrig93489'}_
 
 **Return Type:** json
 
-### APIClient.keep_alive()
-Sends a keep alive request
+### APIClient.keep_alive(session)
+Sends a keep alive request.
 
-**Parameters:** /
+**Parameters:**
+* **session** : (optional) Requests.session
 
 **Returns:** _{'status': 'SUCCESS', 'error': '', 'token': 'abcdefrig93489', 'product': 'app_key'}_
 
 **Return Type:** json
 
-### APIClient.logout()
-Sends a logout request
+### APIClient.logout(session)
+Sends a logout request.
 
-**Parameters:** /
+**Parameters:**
+* **session** : (optional) Requests.session
 
 **Returns:** _{'status': 'SUCCESS', 'error': '', 'token': 'abcdefrig93489', 'product': 'app_key'}_
 
