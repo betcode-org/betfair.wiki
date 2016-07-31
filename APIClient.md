@@ -1,8 +1,8 @@
 # APIClient
 
-```python
-betfairlightweight.APIClient(username, password, app_key, certs, locale)
-```
+>### betfairlightweight.APIClient(username, password, app_key, certs, locale)
+
+
 ### Parameters:
 * **username** -- Betfair username
 * **password** -- Betfair password
@@ -32,7 +32,7 @@ Sends a login request.
 
 **Returns:** _{'loginStatus': 'SUCCESS', 'sessionToken': 'abcdefrig93489'}_
 
-**Return Type:** json   
+**Return Type:** json
 
 >### APIClient.keep_alive(session)
 
@@ -43,8 +43,9 @@ Sends a keep alive request.
 
 **Returns:** _{'status': 'SUCCESS', 'error': '', 'token': 'abcdefrig93489', 'product': 'app_key'}_
 
-**Return Type:** json       
-  
+**Return Type:** json   
+   
+   
 
 >### APIClient.logout(session)
 
