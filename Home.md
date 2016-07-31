@@ -1,6 +1,6 @@
 #Welcome to the betfairlightweight wiki!
 
-* Setup
+* [Setup](https://github.com/LiamPa/betfairlightweight/wiki/Setup)
 * APIClient
 * Endpoints
 * Resources
