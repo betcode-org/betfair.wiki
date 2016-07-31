@@ -65,3 +65,227 @@ Sends a logout request.
 ***
 
 ## Betting
+
+>### APIClient.betting.list_event_types(params, session)
+
+Sends a ?.
+
+**Parameters:**
+* **params** : json filter dictionary
+* **session** : (optional) Requests.session
+
+**Returns:** ?
+
+**Return Type:** ?   
+
+--
+
+>### APIClient.betting.list_competitions(params, session)
+
+Sends a ?.
+
+**Parameters:**
+* **params** : json filter dictionary
+* **session** : (optional) Requests.session
+
+**Returns:** ?
+
+**Return Type:** ?   
+
+--
+
+>### APIClient.betting.list_time_ranges(params, session)
+
+Sends a ?.
+
+**Parameters:**
+* **params** : json filter dictionary
+* **session** : (optional) Requests.session
+
+**Returns:** ?
+
+**Return Type:** ?   
+
+--
+
+>### APIClient.betting.list_events(params, session)
+
+Sends a ?.
+
+**Parameters:**
+* **params** : json filter dictionary
+* **session** : (optional) Requests.session
+
+**Returns:** ?
+
+**Return Type:** ?   
+
+--
+
+>### APIClient.betting.list_market_types(params, session)
+
+Sends a ?.
+
+**Parameters:**
+* **params** : json filter dictionary
+* **session** : (optional) Requests.session
+
+**Returns:** ?
+
+**Return Type:** ?   
+
+--
+
+>### APIClient.betting.list_countries(params, session)
+
+Sends a ?.
+
+**Parameters:**
+* **params** : json filter dictionary
+* **session** : (optional) Requests.session
+
+**Returns:** ?
+
+**Return Type:** ?   
+
+--
+
+>### APIClient.betting.list_venues(params, session)
+
+Sends a ?.
+
+**Parameters:**
+* **params** : json filter dictionary
+* **session** : (optional) Requests.session
+
+**Returns:** ?
+
+**Return Type:** ?   
+
+--
+
+>### APIClient.betting.list_market_catalogue(params, session)
+
+Sends a ?.
+
+**Parameters:**
+* **params** : json filter dictionary
+* **session** : (optional) Requests.session
+
+**Returns:** ?
+
+**Return Type:** ?   
+
+--
+
+>### APIClient.betting.list_market_book(params, session)
+
+Sends a ?.
+
+**Parameters:**
+* **params** : json filter dictionary
+* **session** : (optional) Requests.session
+
+**Returns:** ?
+
+**Return Type:** ?   
+
+--
+
+>### APIClient.betting.list_current_orders(params, session)
+
+Sends a ?.
+
+**Parameters:**
+* **params** : json filter dictionary
+* **session** : (optional) Requests.session
+
+**Returns:** ?
+
+**Return Type:** ?   
+
+--
+
+>### APIClient.betting.list_cleared_orders(params, session)
+
+Sends a ?.
+
+**Parameters:**
+* **params** : json filter dictionary
+* **session** : (optional) Requests.session
+
+**Returns:** ?
+
+**Return Type:** ?   
+
+--
+
+>### APIClient.betting.list_market_profit_and_loss(params, session)
+
+Sends a ?.
+
+**Parameters:**
+* **params** : json filter dictionary
+* **session** : (optional) Requests.session
+
+**Returns:** ?
+
+**Return Type:** ?   
+
+--
+
+>### APIClient.betting.place_orders(params, session)
+
+Sends a ?.
+
+**Parameters:**
+* **params** : json filter dictionary
+* **session** : (optional) Requests.session
+
+**Returns:** ?
+
+**Return Type:** ?   
+
+--
+
+>### APIClient.betting.cancel_orders(params, session)
+
+Sends a ?.
+
+**Parameters:**
+* **params** : json filter dictionary
+* **session** : (optional) Requests.session
+
+**Returns:** ?
+
+**Return Type:** ?   
+
+--
+
+>### APIClient.betting.update_orders(params, session)
+
+Sends a ?.
+
+**Parameters:**
+* **params** : json filter dictionary
+* **session** : (optional) Requests.session
+
+**Returns:** ?
+
+**Return Type:** ?   
+
+--
+
+>### APIClient.betting.replace_orders(params, session)
+
+Sends a ?.
+
+**Parameters:**
+* **params** : json filter dictionary
+* **session** : (optional) Requests.session
+
+**Returns:** ?
+
+**Return Type:** ?   
+
+--
