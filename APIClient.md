@@ -4,19 +4,21 @@
 
 
 ### Parameters:
-* **username** -- Betfair username
-* **password** -- Betfair password
-* **app_key** -- Betfair application key
-* **certs** -- Betfair certificates
-* **locale** -- Used for identity and api urls
+* **username** : Betfair username
+* **password** : Betfair password
+* **app_key** : Betfair application key
+* **certs** : Betfair certificates
+* **locale** : Used for identity and api urls
 
-### Returns:
-* betfairlightweight.APIClient object
+**Returns:** APIClient object
+
+**Return Type:** betfairlightweight.APIClient
 
 ### Usage
 ```python
 >>> import betfairlightweight
 >>> trading = betfairlightweight.APIClient('username', 'password', app_key='app_key')
+
 <betfairlightweight.apiclient.APIClient at 0x103beecc0>
 ```
 
@@ -34,6 +36,8 @@ Sends a login request.
 
 **Return Type:** json
 
+--
+
 >### APIClient.keep_alive(session)
 
 Sends a keep alive request.
@@ -44,8 +48,8 @@ Sends a keep alive request.
 **Returns:** _{'status': 'SUCCESS', 'error': '', 'token': 'abcdefrig93489', 'product': 'app_key'}_
 
 **Return Type:** json   
-   
-   
+
+--
 
 >### APIClient.logout(session)
 
