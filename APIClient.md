@@ -288,9 +288,9 @@ Sends a replace orders request.
 
 **Return Type:** resources.ReplaceOrders
 
-## Accounts
+## Account
 
->### APIClient.betting.?(params, session)
+>### APIClient.account.?(params, session)
 
 Sends a ? request.
 
@@ -303,3 +303,8 @@ Sends a ? request.
 **Return Type:** resources.?   
 
 --
+
+## Navigation
+## RaceStatus
+## Scores
+## Streaming
