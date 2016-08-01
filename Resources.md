@@ -18,6 +18,6 @@
 
 ## Account
 ## Navigation
-## RaceStatus
 ## Scores
+## InPlayService
 ## Streaming
