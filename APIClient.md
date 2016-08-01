@@ -307,6 +307,6 @@ Sends a ? request.
 --
 
 ## Navigation
-## RaceStatus
 ## Scores
+## InPlayService
 ## Streaming
