@@ -129,6 +129,13 @@ Sends a competitions request.
 
 **Return Type:** [resources.CompetitionResult](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcescompetitionresult)    
 
+### Usage
+```python
+>>> trading.betting.list_competitions({'filter': {}})
+
+[<CompetitionResult>, <CompetitionResult>, ..]
+```
+
 --
 
 >### APIClient.betting.list_time_ranges(params, session)
@@ -142,6 +149,13 @@ Sends a time range request.
 **Returns:** List of TimeRangeResult objects
 
 **Return Type:** [resources.TimeRangeResult](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcestimerangeresult)    
+
+### Usage
+```python
+>>> trading.betting.list_time_ranges({"filter": {}, "granularity": "DAYS"})
+
+[<TimeRangeResult>, <TimeRangeResult>, ..]
+```
 
 --
 
@@ -157,6 +171,13 @@ Sends a event request.
 
 **Return Type:** [resources.EventResult](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourceseventresult)    
 
+### Usage
+```python
+>>> trading.betting.list_events({"filter": {}})
+
+[<EventResult>, <EventResult>, ..]
+```
+
 --
 
 >### APIClient.betting.list_market_types(params, session)
@@ -170,6 +191,13 @@ Sends a market type request.
 **Returns:** List of MarketTypeResult objects
 
 **Return Type:** [resources.MarketTypeResult](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesmarkettyperesult)    
+
+### Usage
+```python
+>>> trading.betting.list_market_types({"filter": {}})
+
+[<MarketTypeResult>, <MarketTypeResult>, ..]
+```
 
 --
 
@@ -185,6 +213,13 @@ Sends a countries request.
 
 **Return Type:** [resources.CountryResult](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcescountryresult)    
 
+### Usage
+```python
+>>> trading.betting.list_countries({"filter": {}})
+
+[<CountryResult>, <CountryResult>, ..]
+```
+
 --
 
 >### APIClient.betting.list_venues(params, session)
@@ -198,6 +233,13 @@ Sends a venue request.
 **Returns:** List of VenueResult objects
 
 **Return Type:** [resources.VenueResult](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesvenueresult)      
+
+### Usage
+```python
+>>> trading.betting.list_venues({"filter": {}})
+
+[<VenueResult>, <VenueResult>, ..]
+```
 
 --
 
@@ -213,6 +255,17 @@ Sends a market catalogue request.
 
 **Return Type:** [resources.MarketCatalogue](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesmarketcatalogue)      
 
+### Usage
+```python
+>>> trading.betting.list_market_catalogue({
+    "filter": {},
+    "maxResults": "1",
+    "marketProjection": ["COMPETITION", "EVENT", "EVENT_TYPE", "MARKET_DESCRIPTION", "RUNNER_DESCRIPTION",
+                         "RUNNER_METADATA", "MARKET_START_TIME"]}))
+
+[<MarketCatalogue>, <MarketCatalogue>, ..]
+```
+
 --
 
 >### APIClient.betting.list_market_book(params, session)
@@ -226,6 +279,18 @@ Sends a market book request.
 **Returns:** List of MarketBook objects
 
 **Return Type:** [resources.MarketBook](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesmarketbook)    
+
+### Usage
+```python
+>>> trading.betting.list_market_book({
+    "marketIds":["1.126191597"],
+    "priceProjection":{
+        "priceData":["SP_AVAILABLE","SP_TRADED","EX_BEST_OFFERS","EX_ALL_OFFERS","EX_TRADED"]
+     }
+    }))
+
+[<MarketBook>, <MarketBook>, ..]
+```
 
 --
 
@@ -241,6 +306,13 @@ Sends a current orders request.
 
 **Return Type:** [resources.CurrentOrders](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcescurrentorders)   
 
+### Usage
+```python
+>>> trading.betting.list_current_orders({"dateRange": {}})
+
+<CurrentOrders>
+```
+
 --
 
 >### APIClient.betting.list_cleared_orders(params, session)
@@ -255,6 +327,13 @@ Sends a cleared orders request.
 
 **Return Type:** [resources.ClearedOrders](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesclearedorders)     
 
+### Usage
+```python
+>>> trading.betting.list_cleared_orders({"betStatus": "SETTLED", "settledDateRange": {}})
+
+<ClearedOrders>
+```
+
 --
 
 >### APIClient.betting.list_market_profit_and_loss(params, session)
@@ -268,6 +347,13 @@ Sends a market profit and loss request.
 **Returns:** MarketProfitLoss object
 
 **Return Type:** [resources.MarketProfitLoss](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesmarketprofitloss)    
+
+### Usage
+```python
+>>> trading.betting.list_market_profit_and_loss({"marketIds":["1.125875377"]})
+
+[<MarketProfitLoss>, <MarketProfitLoss>, ..]
+```
 
 --
 
