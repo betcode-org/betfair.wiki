@@ -328,9 +328,9 @@ Sends a get account statement request.
 * **params** : (dict) filter
 * **session** : (optional) Requests.session
 
-**Returns:** List of AccountStatement objects
+**Returns:** AccountStatementResult object
 
-**Return Type:** [resources.account.AccountStatement]
+**Return Type:** resources.account.AccountStatementResult
 
 --
 
