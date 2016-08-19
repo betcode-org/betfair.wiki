@@ -19,9 +19,9 @@
 ### Usage
 ```python
 >>> import betfairlightweight
->>> trading = betfairlightweight.APIClient('username', 'password', app_key='app_key')
+>>> trading = betfairlightweight.APIClient('username', 'password')
 
-<betfairlightweight.apiclient.APIClient at 0x103beecc0>
+<APIClient username>
 ```
 
 ***
