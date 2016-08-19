@@ -292,19 +292,76 @@ Sends a replace orders request.
 
 ## Account
 
->### APIClient.account.?(params, session)
+>### APIClient.account.get_account_funds(params, session)
 
-Sends a ? request.
+Sends a get account funds request.
 
 **Parameters:**
 * **params** : (dict) filter
 * **session** : (optional) Requests.session
 
-**Returns:** List of ? objects
+**Returns:** AccountFunds object
 
-**Return Type:** resources.?   
+**Return Type:** resources.account.AccountFunds  
 
 --
+
+>### APIClient.account.get_account_details(params, session)
+
+Sends a get account details request.
+
+**Parameters:**
+* **params** : (dict) filter
+* **session** : (optional) Requests.session
+
+**Returns:** AccountDetails object
+
+**Return Type:** resources.account.AccountDetails  
+
+--
+
+>### APIClient.account.get_account_statement(params, session)
+
+Sends a get account statement request.
+
+**Parameters:**
+* **params** : (dict) filter
+* **session** : (optional) Requests.session
+
+**Returns:** List of AccountStatement object
+
+**Return Type:** [resources.account.AccountStatement]
+
+--
+
+>### APIClient.account.list_currency_rates(params, session)
+
+Sends a list currency rates request.
+
+**Parameters:**
+* **params** : (dict) filter
+* **session** : (optional) Requests.session
+
+**Returns:** List of CurrencyRate object
+
+**Return Type:** [resources.account.CurrencyRate]
+
+--
+
+>### APIClient.account.transfer_funds(params, session)
+
+Sends a transfer funds request.
+
+**Parameters:**
+* **params** : (dict) filter
+* **session** : (optional) Requests.session
+
+**Returns:** TransferFunds object
+
+**Return Type:** [resources.account.TransferFunds]
+
+--
+
 
 ## Navigation
 ## Scores
