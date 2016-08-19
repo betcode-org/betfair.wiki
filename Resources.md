@@ -17,7 +17,18 @@
 >### resources.ReplaceOrders
 
 ## Account
+
+>### resources.AccountFunds
+>### resources.AccountDetails
+>### resources.AccountStatementResult
+>### resources.CurrencyRate
+>### resources.TransferFunds
+
 ## Navigation
+
 ## Scores
+
+>### resources.RaceDetails
+
 ## InPlayService
 ## Streaming
