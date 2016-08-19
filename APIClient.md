@@ -328,7 +328,7 @@ Sends a get account statement request.
 * **params** : (dict) filter
 * **session** : (optional) Requests.session
 
-**Returns:** List of AccountStatement object
+**Returns:** List of AccountStatement objects
 
 **Return Type:** [resources.account.AccountStatement]
 
@@ -342,7 +342,7 @@ Sends a list currency rates request.
 * **params** : (dict) filter
 * **session** : (optional) Requests.session
 
-**Returns:** List of CurrencyRate object
+**Returns:** List of CurrencyRate objects
 
 **Return Type:** [resources.account.CurrencyRate]
 
@@ -358,12 +358,24 @@ Sends a transfer funds request.
 
 **Returns:** TransferFunds object
 
-**Return Type:** [resources.account.TransferFunds]
+**Return Type:** resources.account.TransferFunds
 
 --
 
 
 ## Navigation
+
+>### APIClient.navigation.list_navigation(session)
+
+Sends a json navigation request.
+
+**Parameters:**
+* **session** : (optional) Requests.session
+
+**Returns:** json object
+
+**Return Type:** json
+
 ## Scores
 ## InPlayService
 ## Streaming
