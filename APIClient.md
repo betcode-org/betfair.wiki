@@ -377,5 +377,18 @@ Sends a json navigation request.
 **Return Type:** json
 
 ## Scores
+
+>### APIClient.scores.list_race_details(params, session)
+
+Sends a list race details request.
+
+**Parameters:**
+* **params** : (dict) filter
+* **session** : (optional) Requests.session
+
+**Returns:** List of RaceDetails objects
+
+**Return Type:** resources.account.RaceDetails
+
 ## InPlayService
 ## Streaming
