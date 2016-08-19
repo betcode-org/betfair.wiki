@@ -258,10 +258,10 @@ Sends a market catalogue request.
 ### Usage
 ```python
 >>> trading.betting.list_market_catalogue({
-    "filter": {},
-    "maxResults": "1",
-    "marketProjection": ["COMPETITION", "EVENT", "EVENT_TYPE", "MARKET_DESCRIPTION", "RUNNER_DESCRIPTION",
-                         "RUNNER_METADATA", "MARKET_START_TIME"]}))
+        "filter": {},
+        "maxResults": "1",
+        "marketProjection": ["COMPETITION", "MARKET_DESCRIPTION"]
+    }))
 
 [<MarketCatalogue>, <MarketCatalogue>, ..]
 ```
@@ -283,10 +283,10 @@ Sends a market book request.
 ### Usage
 ```python
 >>> trading.betting.list_market_book({
-    "marketIds":["1.126191597"],
-    "priceProjection":{
-        "priceData":["SP_AVAILABLE","SP_TRADED","EX_BEST_OFFERS","EX_ALL_OFFERS","EX_TRADED"]
-     }
+        "marketIds":["1.126191597"],
+        "priceProjection":{
+            "priceData":["EX_BEST_OFFERS"]
+        }
     }))
 
 [<MarketBook>, <MarketBook>, ..]
@@ -329,7 +329,10 @@ Sends a cleared orders request.
 
 ### Usage
 ```python
->>> trading.betting.list_cleared_orders({"betStatus": "SETTLED", "settledDateRange": {}})
+>>> trading.betting.list_cleared_orders({
+        "betStatus": "SETTLED",
+        "settledDateRange": {}
+    })
 
 <ClearedOrders>
 ```
@@ -350,7 +353,9 @@ Sends a market profit and loss request.
 
 ### Usage
 ```python
->>> trading.betting.list_market_profit_and_loss({"marketIds":["1.125875377"]})
+>>> trading.betting.list_market_profit_and_loss({
+        "marketIds":["1.125875377"]
+    })
 
 [<MarketProfitLoss>, <MarketProfitLoss>, ..]
 ```
