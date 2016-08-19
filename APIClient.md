@@ -38,6 +38,14 @@ Sends a login request.
 
 **Return Type:** json
 
+### Usage
+```python
+>>> trading.login()
+
+{'loginStatus': 'SUCCESS',
+ 'sessionToken': 'wefewfewfefefewfef='}
+```
+
 --
 
 >### APIClient.keep_alive(session)
@@ -51,6 +59,16 @@ Sends a keep alive request.
 
 **Return Type:** json   
 
+### Usage
+```python
+>>> trading.keep_alive()
+
+{'error': '',
+ 'product': 'app_key',
+ 'status': 'SUCCESS',
+ 'token': 'wefewfewfefefewfef='}
+```
+
 --
 
 >### APIClient.logout(session)
@@ -63,6 +81,16 @@ Sends a logout request.
 **Returns:** _{'status': 'SUCCESS', 'error': '', 'token': 'abcdefrig93489', 'product': 'app_key'}_
 
 **Return Type:** json
+
+### Usage
+```python
+>>> trading.logout()
+
+{'error': '',
+ 'product': 'app_key',
+ 'status': 'SUCCESS',
+ 'token': 'wefewfewfefefewfef='}
+```
 
 ***
 
