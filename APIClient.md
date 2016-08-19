@@ -21,7 +21,7 @@
 >>> import betfairlightweight
 >>> trading = betfairlightweight.APIClient('username', 'password')
 
-<APIClient username>
+<APIClient [username]>
 ```
 
 ***
@@ -107,6 +107,13 @@ Sends a event type request.
 **Returns:** List of EventTypeResult objects
 
 **Return Type:** [resources.EventTypeResult](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourceseventtyperesult)   
+
+### Usage
+```python
+>>> trading.betting.list_event_types({'filter': {}})
+
+[<EventTypeResult>, <EventTypeResult>, ..]
+```
 
 --
 
