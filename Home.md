@@ -2,6 +2,6 @@
 
 ## [APIClient](https://github.com/LiamPa/betfairlightweight/wiki/APIClient)
 ## [Resources](https://github.com/LiamPa/betfairlightweight/wiki/Resources)
-## Exceptions
-## Tutorial
+## [Exceptions](https://github.com/LiamPa/betfairlightweight/wiki/Exceptions)
+## [Tutorial](https://github.com/LiamPa/betfairlightweight/wiki/Tutorial)
 ## [Setup](https://github.com/LiamPa/betfairlightweight/wiki/Setup)
