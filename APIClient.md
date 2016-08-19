@@ -259,11 +259,11 @@ Sends a market catalogue request.
 ```python
 >>> trading.betting.list_market_catalogue({
         "filter": {},
-        "maxResults": "1",
+        "maxResults": "2",
         "marketProjection": ["COMPETITION", "MARKET_DESCRIPTION"]
     }))
 
-[<MarketCatalogue>, <MarketCatalogue>, ..]
+[<MarketCatalogue>, <MarketCatalogue>]
 ```
 
 --
@@ -289,7 +289,7 @@ Sends a market book request.
         }
     }))
 
-[<MarketBook>, <MarketBook>, ..]
+[<MarketBook>]
 ```
 
 --
