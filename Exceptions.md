@@ -18,11 +18,11 @@ Raised when status code returned is not 200.
 
 >### betfairlightweight.exceptions.LoginError
 
-Raised when loginStatus is not 'SUCCESS' in json response from APIClient.login().
+Raised when loginStatus is not 'SUCCESS' in json response from APIClient.login()
 
 >### betfairlightweight.exceptions.KeepAliveError
 
-Raised when status is not 'SUCCESS' from APIClient.keep_alive().
+Raised when status is not 'SUCCESS' from APIClient.keep_alive()
 
 >### betfairlightweight.exceptions.APIError
 
@@ -34,7 +34,7 @@ Raised when transaction count goes over the 1000 per hour limit.
 
 >### betfairlightweight.exceptions.LogoutError
 
-Raised when status is not 'SUCCESS' from APIClient.logout().
+Raised when status is not 'SUCCESS' from APIClient.logout()
 
 >### betfairlightweight.exceptions.SocketError
 
