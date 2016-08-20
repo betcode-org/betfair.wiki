@@ -29,7 +29,7 @@
 ## Identity
 >### APIClient.login(session)
 
-Sends a login request.
+Sends a login request, session token and login time set if successful.
 
 **Parameters:** 
 * **session** : (optional) Requests.session
@@ -50,7 +50,7 @@ Sends a login request.
 
 >### APIClient.keep_alive(session)
 
-Sends a keep alive request.
+Sends a keep alive request, login time and session token updated if successful.
 
 **Parameters:**
 * **session** : (optional) Requests.session
@@ -73,7 +73,7 @@ Sends a keep alive request.
 
 >### APIClient.logout(session)
 
-Sends a logout request.
+Sends a logout request, login time and session token set to None.
 
 **Parameters:**
 * **session** : (optional) Requests.session
