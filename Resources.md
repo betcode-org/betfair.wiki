@@ -5,23 +5,18 @@ Based on [becket](https://github.com/phalt/beckett) resource.
 ### Usage
 ```python
 >>> base_resource = BaseResource(date_time_sent=datetime.datetime.now())
-
 <BaseResource>
 
 >>> base_resource.date_time_sent
-
 datetime.datetime(2016, 8, 20, 10, 35, 12, 548634)
 
 >>> base_resource.data
-
 {}
 
 >>> base_resource.json()
-
 '{}'
 
 >>> base_resource.elapsed_time
-
 2.345
 
 ```
