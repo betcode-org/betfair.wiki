@@ -110,7 +110,7 @@ Sends a event type request.
 
 ### Usage
 ```python
->>> trading.betting.list_event_types({'filter': {}})
+>>> trading.betting.list_event_types(params={'filter': {}})
 
 [<EventTypeResult>, <EventTypeResult>, ..]
 ```
@@ -131,7 +131,7 @@ Sends a competitions request.
 
 ### Usage
 ```python
->>> trading.betting.list_competitions({'filter': {}})
+>>> trading.betting.list_competitions(params={'filter': {}})
 
 [<CompetitionResult>, <CompetitionResult>, ..]
 ```
@@ -152,7 +152,7 @@ Sends a time range request.
 
 ### Usage
 ```python
->>> trading.betting.list_time_ranges({"filter": {}, "granularity": "DAYS"})
+>>> trading.betting.list_time_ranges(params={"filter": {}, "granularity": "DAYS"})
 
 [<TimeRangeResult>, <TimeRangeResult>, ..]
 ```
@@ -173,7 +173,7 @@ Sends a event request.
 
 ### Usage
 ```python
->>> trading.betting.list_events({"filter": {}})
+>>> trading.betting.list_events(params={"filter": {}})
 
 [<EventResult>, <EventResult>, ..]
 ```
@@ -194,7 +194,7 @@ Sends a market type request.
 
 ### Usage
 ```python
->>> trading.betting.list_market_types({"filter": {}})
+>>> trading.betting.list_market_types(params={"filter": {}})
 
 [<MarketTypeResult>, <MarketTypeResult>, ..]
 ```
@@ -215,7 +215,7 @@ Sends a countries request.
 
 ### Usage
 ```python
->>> trading.betting.list_countries({"filter": {}})
+>>> trading.betting.list_countries(params={"filter": {}})
 
 [<CountryResult>, <CountryResult>, ..]
 ```
@@ -236,7 +236,7 @@ Sends a venue request.
 
 ### Usage
 ```python
->>> trading.betting.list_venues({"filter": {}})
+>>> trading.betting.list_venues(params={"filter": {}})
 
 [<VenueResult>, <VenueResult>, ..]
 ```
@@ -257,7 +257,7 @@ Sends a market catalogue request.
 
 ### Usage
 ```python
->>> trading.betting.list_market_catalogue({
+>>> trading.betting.list_market_catalogue(params={
         "filter": {},
         "maxResults": "2",
         "marketProjection": ["COMPETITION", "MARKET_DESCRIPTION"]
@@ -282,7 +282,7 @@ Sends a market book request.
 
 ### Usage
 ```python
->>> trading.betting.list_market_book({
+>>> trading.betting.list_market_book(params={
         "marketIds":["1.126191597"],
         "priceProjection":{
             "priceData":["EX_BEST_OFFERS"]
@@ -308,7 +308,7 @@ Sends a current orders request.
 
 ### Usage
 ```python
->>> trading.betting.list_current_orders({"dateRange": {}})
+>>> trading.betting.list_current_orders(params={"dateRange": {}})
 
 <CurrentOrders>
 ```
@@ -329,7 +329,7 @@ Sends a cleared orders request.
 
 ### Usage
 ```python
->>> trading.betting.list_cleared_orders({
+>>> trading.betting.list_cleared_orders(params={
         "betStatus": "SETTLED",
         "settledDateRange": {}
     })
@@ -353,7 +353,7 @@ Sends a market profit and loss request.
 
 ### Usage
 ```python
->>> trading.betting.list_market_profit_and_loss({
+>>> trading.betting.list_market_profit_and_loss(params={
         "marketIds":["1.125875377"]
     })
 
@@ -374,6 +374,13 @@ Sends a place orders request.
 
 **Return Type:** [resources.PlaceOrders](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesplaceorders)     
 
+### Usage
+```python
+>>> trading.betting.place_orders(params={})
+
+<PlaceOrders>
+```
+
 --
 
 >### APIClient.betting.cancel_orders(params, session)
@@ -387,6 +394,13 @@ Sends a cancel orders request.
 **Returns:** CancelOrders object
 
 **Return Type:** [resources.CancelOrders](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcescancelorders)      
+
+### Usage
+```python
+>>> trading.betting.cancel_orders(params={})
+
+<CancelOrders>
+```
 
 --
 
@@ -402,6 +416,13 @@ Sends a update orders request.
 
 **Return Type:** [resources.UpdateOrders](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesupdateorders)      
 
+### Usage
+```python
+>>> trading.betting.update_orders(params={})
+
+<UpdateOrders>
+```
+
 --
 
 >### APIClient.betting.replace_orders(params, session)
@@ -415,6 +436,13 @@ Sends a replace orders request.
 **Returns:** ReplaceOrders object
 
 **Return Type:** [resources.ReplaceOrders](https://github.com/LiamPa/betfairlightweight/wiki/Resources#resourcesreplaceorders)   
+
+### Usage
+```python
+>>> trading.betting.replace_orders(params={})
+
+<ReplaceOrders>
+```
 
 ## Account
 
@@ -430,6 +458,13 @@ Sends a get account funds request.
 
 **Return Type:** resources.account.AccountFunds  
 
+### Usage
+```python
+>>> trading.account.get_account_funds(params={})
+
+<AccountFunds>
+```
+
 --
 
 >### APIClient.account.get_account_details(params, session)
@@ -443,6 +478,13 @@ Sends a get account details request.
 **Returns:** AccountDetails object
 
 **Return Type:** resources.account.AccountDetails  
+
+### Usage
+```python
+>>> trading.account.get_account_details(params={})
+
+<AccountDetails>
+```
 
 --
 
@@ -458,6 +500,13 @@ Sends a get account statement request.
 
 **Return Type:** resources.account.AccountStatementResult
 
+### Usage
+```python
+>>> trading.account.get_account_statement(params={})
+
+<AccountStatementResult>
+```
+
 --
 
 >### APIClient.account.list_currency_rates(params, session)
@@ -472,6 +521,13 @@ Sends a list currency rates request.
 
 **Return Type:** [resources.account.CurrencyRate]
 
+### Usage
+```python
+>>> trading.account.list_currency_rates(params={})
+
+[<CurrencyRate>, <CurrencyRate>, ..]
+```
+
 --
 
 >### APIClient.account.transfer_funds(params, session)
@@ -485,6 +541,17 @@ Sends a transfer funds request.
 **Returns:** TransferFunds object
 
 **Return Type:** resources.account.TransferFunds
+
+### Usage
+```python
+>>> trading.account.transfer_funds(params={
+        'from': 'UK',
+        'to': 'AUSTRALIAN',
+        'amount': '0.01'
+    })
+
+<TransferFunds>
+```
 
 --
 
@@ -502,6 +569,13 @@ Sends a json navigation request.
 
 **Return Type:** json
 
+### Usage
+```python
+>>> trading.navigation.list_navigation()
+
+{'event': ...}
+```
+
 ## Scores
 
 >### APIClient.scores.list_race_details(params, session)
@@ -515,6 +589,13 @@ Sends a list race details request.
 **Returns:** List of RaceDetails objects
 
 **Return Type:** resources.account.RaceDetails
+
+### Usage
+```python
+>>> trading.scores.list_race_details(params={'marketIds': []})
+
+[<RaceDetails>, <RaceDetails> ..]
+```
 
 ## InPlayService
 ## Streaming
