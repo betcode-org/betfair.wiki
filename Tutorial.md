@@ -17,7 +17,9 @@
 
 >>> trading._login_time
 datetime.datetime(2016, 8, 20, 10, 45, 30, 771257)
+```
 
+```python
 >>> trading.logout()
 {'error': '',
  'product': 'app_key',
