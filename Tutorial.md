@@ -1,3 +1,27 @@
 #Tutorial
 
->### Tutorial 1, Login and out
+>### Tutorial: Login and out
+
+```python
+>>> import betfairlightweight
+>>> trading = betfairlightweight.APIClient('username', 'password')
+
+<APIClient [username]>
+
+>>> trading.login()
+{'loginStatus': 'SUCCESS',
+ 'sessionToken': 'wefewfewfefefewfef='}
+
+>>> trading.session_token
+'wefewfewfefefewfef='
+
+>>> trading._login_time
+datetime.datetime(2016, 8, 20, 10, 45, 30, 771257)
+
+>>> trading.logout()
+{'error': '',
+ 'product': 'app_key',
+ 'status': 'SUCCESS',
+ 'token': 'wefewfewfefefewfef='}
+
+```
