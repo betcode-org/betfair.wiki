@@ -663,14 +663,14 @@ Sends a get scores request.
 * **data_entries** : (list) filter
 * **session** : (optional) Requests.session
 
-**Returns:** ? object
+**Returns:** List of RaceCard objects
 
-**Return Type:** resources.?
+**Return Type:** resources.race_card.RaceCard
 
 ### Usage
 ```python
 >>> trading.race_card.get_race_card(market_ids=['1.23456', '1.23457'],
                                     data_entries=['RACE'])
 
-[<?>, <?>, ..]
+[<RaceCard>, <RaceCard>, ..]
 ```
