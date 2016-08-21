@@ -7,10 +7,10 @@ Based on [becket](https://github.com/phalt/beckett) resource.
 >>> base_resource = BaseResource(date_time_sent=datetime.datetime.now())
 <BaseResource>
 
->>> base_resource.date_time_sent
+>>> base_resource._date_time_sent
 datetime.datetime(2016, 8, 20, 10, 35, 12, 548634)
 
->>> base_resource.data
+>>> base_resource._data
 {}
 
 >>> base_resource.json()
