@@ -639,3 +639,38 @@ Sends a get scores request.
 ## Streaming
 
 ## RaceCard
+>### APIClient.race_card.login(session)
+
+Sends a login request and updates app_key.
+
+**Parameters:**
+* **session** : (optional) Requests.session
+
+**Returns:** None
+
+### Usage
+```python
+>>> trading.race_card.login()
+
+```
+
+>### APIClient.race_card.get_race_card(market_ids, data_entries, session)
+
+Sends a get scores request.
+
+**Parameters:**
+* **market_ids** : (list) filter
+* **data_entries** : (list) filter
+* **session** : (optional) Requests.session
+
+**Returns:** ? object
+
+**Return Type:** resources.?
+
+### Usage
+```python
+>>> trading.race_card.get_race_card(market_ids=['1.23456', '1.23457'],
+                                    data_entries=['RACE'])
+
+[<?>, <?>, ..]
+```
