@@ -598,4 +598,44 @@ Sends a list race details request.
 ```
 
 ## InPlayService
+>### APIClient.in_play_service.get_event_timeline(event_id, session)
+
+Sends a get event timeline request.
+
+**Parameters:**
+* **event_id** : (int) filter
+* **session** : (optional) Requests.session
+
+**Returns:** ? object
+
+**Return Type:** resources.?
+
+### Usage
+```python
+>>> trading.in_play_service.get_event_timeline(event_id=123456)
+
+<?>
+```
+
+>### APIClient.in_play_service.get_scores(event_ids, session)
+
+Sends a get scores request.
+
+**Parameters:**
+* **event_id** : (list) filter
+* **session** : (optional) Requests.session
+
+**Returns:** ? object
+
+**Return Type:** resources.?
+
+### Usage
+```python
+>>> trading.in_play_service.get_scores(event_ids=[123456])
+
+[<?>, <?>, ..]
+```
+
 ## Streaming
+
+## RaceCard
