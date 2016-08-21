@@ -1,6 +1,6 @@
 ## BaseResource
 
-Based on [becket](https://github.com/phalt/beckett) resource.
+Based on a [becket](https://github.com/phalt/beckett) resource.
 
 ### Usage
 ```python
