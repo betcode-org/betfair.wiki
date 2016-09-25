@@ -10,7 +10,7 @@
 * **certs** : Directory for Betfair certificates, defaults to /certs/ if not provided
 * **locale** : Used for identity and api urls, defaults to UK Identity URL and Global exchange API URL
   *  Identity: _UK, spain, italy, romania, w_con, europe_
-  *  API: _Global, Australia_
+  *  API: _Global_
 
 **Returns:** APIClient object
 
