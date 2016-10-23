@@ -28,10 +28,6 @@ Raised when status is not 'SUCCESS' from APIClient.keep_alive()
 
 Raised when error present in response.
 
->### betfairlightweight.exceptions.TransactionCountError
-
-Raised when transaction count goes over the 1000 per hour limit.
-
 >### betfairlightweight.exceptions.LogoutError
 
 Raised when status is not 'SUCCESS' from APIClient.logout()
