@@ -1,5 +1,7 @@
 ##Installation
 
+`pip install betfairlightweight`
+
 Install the library by downloading [the source](https://github.com/LiamPa/betfairlightweight/archive/master.zip), navigate in the terminal to the folder containing **betfairlightweight** and then run:
 
 ```python
