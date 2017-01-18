@@ -19,6 +19,13 @@ datetime.datetime(2016, 8, 20, 10, 35, 12, 548634)
 >>> base_resource.elapsed_time
 2.345
 
+# Streaming
+>>> base_resource.streaming_id
+12345
+
+>>> base_resource.publish_time
+1478717720756
+
 ```
 
 ## Betting
