@@ -11,7 +11,7 @@
 * **locale** : Used for identity and api urls, defaults to UK Identity URL and Global exchange API URL
   *  Identity: _UK, spain, italy, romania, w_con, europe_
   *  API: _Global_
-* **certs** : Tuple or list for Betfair certificates.
+* **cert_files** : Tuple or list for Betfair certificates.
 
 **Returns:** APIClient object
 
