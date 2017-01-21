@@ -9,8 +9,7 @@
 <APIClient [username]>
 
 >>> trading.login()
-{'loginStatus': 'SUCCESS',
- 'sessionToken': 'wefewfewfefefewfef='}
+LoginResource
 
 >>> trading.session_token
 'wefewfewfefefewfef='
@@ -31,9 +30,6 @@ Once logged in, the client can be used to make requests. A keep alive request ne
 
 ```python
 >>> trading.logout()
-{'error': '',
- 'product': 'app_key',
- 'status': 'SUCCESS',
- 'token': 'wefewfewfefefewfef='}
+LogoutResource
 
 ```
