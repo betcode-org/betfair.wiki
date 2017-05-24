@@ -1,13 +1,11 @@
 ## BaseResource
 
-Based on a [becket](https://github.com/phalt/beckett) resource.
-
 ### Usage
 ```python
->>> base_resource = BaseResource(date_time_sent=datetime.datetime.now())
+>>> base_resource = BaseResource(elapsed_time=2.345)
 <BaseResource>
 
->>> base_resource._date_time_sent
+>>> base_resource._date_time_created
 datetime.datetime(2016, 8, 20, 10, 35, 12, 548634)
 
 >>> base_resource._data
@@ -20,11 +18,14 @@ datetime.datetime(2016, 8, 20, 10, 35, 12, 548634)
 2.345
 
 # Streaming
->>> base_resource.streaming_id
+>>> base_resource.streaming_unique_id
 12345
 
+>>> base_resource.streaming_update
+{"op":"mcm","id":12345,"clk":"AKEIANcNANkP","pt":1478717720756,"mc":[{"id":"1.128149474"}]}
+
 >>> base_resource.publish_time
-1478717720756
+datetime.datetime(2016, 8, 20, 10, 35, 12, 157836)
 
 ```
 
@@ -59,8 +60,15 @@ datetime.datetime(2016, 8, 20, 10, 35, 12, 548634)
 ## Scores
 
 >### resources.RaceDetails
+>### resources.AvailableEvent
+>### resources.Score
+>### resources.Incidents
 
 ## InPlayService
+
+>### resources.EventTimeline
+>### resources.Scores
+
 ## Streaming
 
 ## RaceCard
