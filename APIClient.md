@@ -43,8 +43,7 @@ Sends a login request, session token and login time set if successful.
 ```python
 >>> trading.login()
 
-{'loginStatus': 'SUCCESS',
- 'sessionToken': 'wefewfewfefefewfef='}
+LoginResource
 ```
 
 --
@@ -64,10 +63,7 @@ Sends a keep alive request, login time and session token updated if successful.
 ```python
 >>> trading.keep_alive()
 
-{'error': '',
- 'product': 'app_key',
- 'status': 'SUCCESS',
- 'token': 'wefewfewfefefewfef='}
+KeepAliveResource
 ```
 
 --
@@ -87,23 +83,22 @@ Sends a logout request, login time and session token set to None.
 ```python
 >>> trading.logout()
 
-{'error': '',
- 'product': 'app_key',
- 'status': 'SUCCESS',
- 'token': 'wefewfewfefefewfef='}
+LogoutResource
 ```
 
 ***
 
 ## Betting
 
->### APIClient.betting.list_event_types(params, session)
+>### APIClient.betting.list_event_types(filter=market_filter(), locale=None, session=None, lightweight=None)
 
 Sends a event type request.
 
 **Parameters:**
-* **params** : (dict) filter
-* **session** : (optional) Requests.session
+* **filter** : (dict) market filter
+* **locale** : (str) locale
+* **session** : (Requests.session) reduces latency
+* **lightweight** : (bool) if True will return raw json
 
 **Returns:** List of EventTypeResult objects
 
@@ -111,7 +106,7 @@ Sends a event type request.
 
 ### Usage
 ```python
->>> trading.betting.list_event_types(params={'filter': {}})
+>>> trading.betting.list_event_types(filter={})
 
 [<EventTypeResult>, <EventTypeResult>, ..]
 ```
