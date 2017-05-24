@@ -22,7 +22,7 @@ datetime.datetime(2016, 8, 20, 10, 35, 12, 548634)
 12345
 
 >>> base_resource.streaming_update
-{"op":"mcm","id":12345,"clk":"AKEIANcNANkP","pt":1478717720756,"mc":[{"id":"1.128149474"}]}
+{"id":"1.128149474","marketDefinition":{"bspMarket":false}}
 
 >>> base_resource.publish_time
 datetime.datetime(2016, 8, 20, 10, 35, 12, 157836)
