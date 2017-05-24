@@ -1,4 +1,4 @@
-##Installation
+## Installation
 
 ```python
 pip install betfairlightweight
@@ -10,7 +10,7 @@ Library can also be installed by downloading [the source](https://github.com/Lia
 python setup.py install
 ```
 
-##Application Key
+## Application Key
 
 Application keys are required from [betfair](http://docs.developer.betfair.com/docs/display/1smk3cen4v3lu3yomq5qye0ni/Application+Keys), these can be provided to the client or added to your .bashprofile:
 
@@ -18,5 +18,5 @@ Application keys are required from [betfair](http://docs.developer.betfair.com/d
 export username = "appkey"
 ```
 
-##Certificates
+## Certificates
 Certificate files are also required from [betfair](http://docs.developer.betfair.com/docs/display/1smk3cen4v3lu3yomq5qye0ni/Non-Interactive+%28bot%29+login), the directory can be provided to the client or they need to be placed in /certs.
