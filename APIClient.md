@@ -35,7 +35,7 @@ Sends a login request, session token and login time set if successful.
 **Parameters:** 
 * **session** : (optional) Requests.session
 
-**Returns:** _{'loginStatus': 'SUCCESS', 'sessionToken': 'abcdefrig93489'}_
+**Returns:** _LoginResource_
 
 **Return Type:** json
 
@@ -55,7 +55,7 @@ Sends a keep alive request, login time and session token updated if successful.
 **Parameters:**
 * **session** : (optional) Requests.session
 
-**Returns:** _{'status': 'SUCCESS', 'error': '', 'token': 'abcdefrig93489', 'product': 'app_key'}_
+**Returns:** _KeepAliveResource_
 
 **Return Type:** json   
 
@@ -75,7 +75,7 @@ Sends a logout request, login time and session token set to None.
 **Parameters:**
 * **session** : (optional) Requests.session
 
-**Returns:** _{'status': 'SUCCESS', 'error': '', 'token': 'abcdefrig93489', 'product': 'app_key'}_
+**Returns:** _LogoutResource_
 
 **Return Type:** json
 
@@ -106,20 +106,22 @@ Sends a event type request.
 
 ### Usage
 ```python
->>> trading.betting.list_event_types(filter={})
+>>> trading.betting.list_event_types()
 
 [<EventTypeResult>, <EventTypeResult>, ..]
 ```
 
 --
 
->### APIClient.betting.list_competitions(params, session)
+>### APIClient.betting.list_competitions(filter=market_filter(), locale=None, session=None, lightweight=None)
 
 Sends a competitions request.
 
 **Parameters:**
-* **params** : (dict) filter
-* **session** : (optional) Requests.session
+* **filter** : (dict) market filter
+* **locale** : (str) locale
+* **session** : (Requests.session) reduces latency
+* **lightweight** : (bool) if True will return raw json
 
 **Returns:** List of CompetitionResult objects
 
@@ -127,20 +129,23 @@ Sends a competitions request.
 
 ### Usage
 ```python
->>> trading.betting.list_competitions(params={'filter': {}})
+>>> trading.betting.list_competitions()
 
 [<CompetitionResult>, <CompetitionResult>, ..]
 ```
 
 --
 
->### APIClient.betting.list_time_ranges(params, session)
+>### APIClient.betting.list_time_ranges(filter=market_filter(), granularity='DAYS', session=None, lightweight=None)
 
 Sends a time range request.
 
 **Parameters:**
-* **params** : (dict) filter
-* **session** : (optional) Requests.session
+* **filter** : (dict) market filter
+* **granularity** : (str) time period
+* **locale** : (str) locale
+* **session** : (Requests.session) reduces latency
+* **lightweight** : (bool) if True will return raw json
 
 **Returns:** List of TimeRangeResult objects
 
@@ -148,20 +153,22 @@ Sends a time range request.
 
 ### Usage
 ```python
->>> trading.betting.list_time_ranges(params={"filter": {}, "granularity": "DAYS"})
+>>> trading.betting.list_time_ranges()
 
 [<TimeRangeResult>, <TimeRangeResult>, ..]
 ```
 
 --
 
->### APIClient.betting.list_events(params, session)
+>### APIClient.betting.list_events(filter=market_filter(), locale=None, session=None, lightweight=None)
 
 Sends a event request.
 
 **Parameters:**
-* **params** : (dict) filter
-* **session** : (optional) Requests.session
+* **filter** : (dict) market filter
+* **locale** : (str) locale
+* **session** : (Requests.session) reduces latency
+* **lightweight** : (bool) if True will return raw json
 
 **Returns:** List of EventResult objects
 
@@ -169,20 +176,22 @@ Sends a event request.
 
 ### Usage
 ```python
->>> trading.betting.list_events(params={"filter": {}})
+>>> trading.betting.list_events()
 
 [<EventResult>, <EventResult>, ..]
 ```
 
 --
 
->### APIClient.betting.list_market_types(params, session)
+>### APIClient.betting.list_market_types(filter=market_filter(), locale=None, session=None, lightweight=None)
 
 Sends a market type request.
 
 **Parameters:**
-* **params** : (dict) filter
-* **session** : (optional) Requests.session
+* **filter** : (dict) market filter
+* **locale** : (str) locale
+* **session** : (Requests.session) reduces latency
+* **lightweight** : (bool) if True will return raw json
 
 **Returns:** List of MarketTypeResult objects
 
@@ -190,20 +199,22 @@ Sends a market type request.
 
 ### Usage
 ```python
->>> trading.betting.list_market_types(params={"filter": {}})
+>>> trading.betting.list_market_types()
 
 [<MarketTypeResult>, <MarketTypeResult>, ..]
 ```
 
 --
 
->### APIClient.betting.list_countries(params, session)
+>### APIClient.betting.list_countries(filter=market_filter(), locale=None, session=None, lightweight=None)
 
 Sends a countries request.
 
 **Parameters:**
-* **params** : (dict) filter
-* **session** : (optional) Requests.session
+* **filter** : (dict) market filter
+* **locale** : (str) locale
+* **session** : (Requests.session) reduces latency
+* **lightweight** : (bool) if True will return raw json
 
 **Returns:** List of CountryResult objects
 
@@ -211,20 +222,22 @@ Sends a countries request.
 
 ### Usage
 ```python
->>> trading.betting.list_countries(params={"filter": {}})
+>>> trading.betting.list_countries()
 
 [<CountryResult>, <CountryResult>, ..]
 ```
 
 --
 
->### APIClient.betting.list_venues(params, session)
+>### APIClient.betting.list_venues(filter=market_filter(), locale=None, session=None, lightweight=None)
 
 Sends a venue request.
 
 **Parameters:**
-* **params** : (dict) filter
-* **session** : (optional) Requests.session
+* **filter** : (dict) market filter
+* **locale** : (str) locale
+* **session** : (Requests.session) reduces latency
+* **lightweight** : (bool) if True will return raw json
 
 **Returns:** List of VenueResult objects
 
@@ -232,20 +245,22 @@ Sends a venue request.
 
 ### Usage
 ```python
->>> trading.betting.list_venues(params={"filter": {}})
+>>> trading.betting.list_venues()
 
 [<VenueResult>, <VenueResult>, ..]
 ```
 
 --
 
->### APIClient.betting.list_market_catalogue(params, session)
+>### APIClient.betting.list_market_catalogue(filter=market_filter(), market_projection=None, sort=None, max_results=1, locale=None, session=None, lightweight=None)
 
 Sends a market catalogue request.
 
 **Parameters:**
-* **params** : (dict) filter
-* **session** : (optional) Requests.session
+* **filter** : (dict) market filter
+* **locale** : (str) locale
+* **session** : (Requests.session) reduces latency
+* **lightweight** : (bool) if True will return raw json
 
 **Returns:** List of MarketCatalogue objects
 
@@ -253,18 +268,14 @@ Sends a market catalogue request.
 
 ### Usage
 ```python
->>> trading.betting.list_market_catalogue(params={
-        "filter": {},
-        "maxResults": "2",
-        "marketProjection": ["COMPETITION", "MARKET_DESCRIPTION"]
-    }))
+>>> trading.betting.list_market_catalogue()
 
 [<MarketCatalogue>, <MarketCatalogue>]
 ```
 
 --
 
->### APIClient.betting.list_market_book(params, session)
+>### APIClient.betting.list_market_book(market_ids, price_projection=None, order_projection=None, match_projection=None, include_overall_position=None, partition_matched_by_strategy_ref=None, customer_strategy_refs=None, currency_code=None, matched_since=None, bet_ids=None, locale=None, session=None, lightweight=None)
 
 Sends a market book request.
 
@@ -278,19 +289,14 @@ Sends a market book request.
 
 ### Usage
 ```python
->>> trading.betting.list_market_book(params={
-        "marketIds":["1.126191597"],
-        "priceProjection":{
-            "priceData":["EX_BEST_OFFERS"]
-        }
-    }))
+>>> trading.betting.list_market_book(market_ids=[])
 
 [<MarketBook>]
 ```
 
 --
 
->### APIClient.betting.list_current_orders(params, session)
+>### APIClient.betting.list_current_orders(bet_ids=None, market_ids=None, order_projection=None, customer_order_refs=None, customer_strategy_refs=None, date_range=time_range(), order_by=None, sort_dir=None, from_record=None, record_count=None, session=None, lightweight=None)
 
 Sends a current orders request.
 
@@ -304,14 +310,14 @@ Sends a current orders request.
 
 ### Usage
 ```python
->>> trading.betting.list_current_orders(params={"dateRange": {}})
+>>> trading.betting.list_current_orders()
 
 <CurrentOrders>
 ```
 
 --
 
->### APIClient.betting.list_cleared_orders(params, session)
+>### APIClient.betting.list_cleared_orders(bet_status='SETTLED', event_type_ids=None, event_ids=None, market_ids=None, runner_ids=None, bet_ids=None, customer_order_refs=None, customer_strategy_refs=None, side=None, settled_date_range=time_range(), group_by=None, include_item_description=None, locale=None, from_record=None, record_count=None, session=None, lightweight=None)
 
 Sends a cleared orders request.
 
@@ -325,17 +331,14 @@ Sends a cleared orders request.
 
 ### Usage
 ```python
->>> trading.betting.list_cleared_orders(params={
-        "betStatus": "SETTLED",
-        "settledDateRange": {}
-    })
+>>> trading.betting.list_cleared_orders()
 
 <ClearedOrders>
 ```
 
 --
 
->### APIClient.betting.list_market_profit_and_loss(params, session)
+>### APIClient.betting.list_market_profit_and_loss(market_ids, include_settled_bets=None, include_bsp_bets=None, net_of_commission=None, session=None, lightweight=None)
 
 Sends a market profit and loss request.
 
@@ -349,16 +352,14 @@ Sends a market profit and loss request.
 
 ### Usage
 ```python
->>> trading.betting.list_market_profit_and_loss(params={
-        "marketIds":["1.125875377"]
-    })
+>>> trading.betting.list_market_profit_and_loss(market_ids=[])
 
 [<MarketProfitLoss>, <MarketProfitLoss>, ..]
 ```
 
 --
 
->### APIClient.betting.place_orders(params, session)
+>### APIClient.betting.place_orders(market_id, instructions, customer_ref=None, market_version=None, customer_strategy_ref=None, async=None, session=None, lightweight=None)
 
 Sends a place orders request.
 
@@ -372,14 +373,14 @@ Sends a place orders request.
 
 ### Usage
 ```python
->>> trading.betting.place_orders(params={})
+>>> trading.betting.place_orders(market_id='', instructions={})
 
 <PlaceOrders>
 ```
 
 --
 
->### APIClient.betting.cancel_orders(params, session)
+>### APIClient.betting.cancel_orders(market_id=None, instructions=None, customer_ref=None, session=None, lightweight=None)
 
 Sends a cancel orders request.
 
@@ -393,14 +394,14 @@ Sends a cancel orders request.
 
 ### Usage
 ```python
->>> trading.betting.cancel_orders(params={})
+>>> trading.betting.cancel_orders()
 
 <CancelOrders>
 ```
 
 --
 
->### APIClient.betting.update_orders(params, session)
+>### APIClient.betting.update_orders(market_id, instructions, customer_ref=None, session=None, lightweight=None)
 
 Sends a update orders request.
 
@@ -414,14 +415,14 @@ Sends a update orders request.
 
 ### Usage
 ```python
->>> trading.betting.update_orders(params={})
+>>> trading.betting.update_orders(market_id='', instructions={})
 
 <UpdateOrders>
 ```
 
 --
 
->### APIClient.betting.replace_orders(params, session)
+>### APIClient.betting.replace_orders(market_id, instructions, customer_ref=None, market_version=None, async=None, session=None, lightweight=None)
 
 Sends a replace orders request.
 
@@ -435,7 +436,7 @@ Sends a replace orders request.
 
 ### Usage
 ```python
->>> trading.betting.replace_orders(params={})
+>>> trading.betting.replace_orders(market_id='', instructions={})
 
 <ReplaceOrders>
 ```
