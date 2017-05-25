@@ -46,7 +46,7 @@ Sends a login request, session token and login time set if successful.
 LoginResource
 ```
 
--
+--
 
 >### APIClient.keep_alive(session)
 
