@@ -1,6 +1,6 @@
 # APIClient
 
->### betfairlightweight.APIClient(username, password, app_key, certs, locale, cert_files)
+>### betfairlightweight.APIClient(username, password, app_key, certs, locale, cert_files, lightweight)
 
 
 **Parameters:**
@@ -12,6 +12,7 @@
   *  Identity: _UK, spain, italy, romania, w_con, europe_
   *  API: _Global_
 * **cert_files** : Tuple or list for Betfair certificates.
+* **lightweight** : (bool) if True will return raw json
 
 **Returns:** APIClient object
 
