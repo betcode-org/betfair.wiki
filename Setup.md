@@ -19,7 +19,7 @@ export username = "appkey"
 ```
 
 ```bash
-export usernamepassword = 'password'
+export usernamepassword = "password"
 ```
 
 ## Certificates
