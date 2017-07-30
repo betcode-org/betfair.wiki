@@ -33,3 +33,5 @@ Once logged in, the client can be used to make requests. A keep alive request ne
 LogoutResource
 
 ```
+
+Please see /examples in the project directory for more.
