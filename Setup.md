@@ -16,11 +16,12 @@ Application keys are required from [betfair](http://docs.developer.betfair.com/d
 
 ```bash
 export username = "appkey"
-# export username = "appkey"
+# e.g. export JohnSmith = "a4586nfgXY"
 ```
 
 ```bash
 export usernamepassword = "password"
+# e.g. export JohnSmithpassword = "beer"
 ```
 
 ## Certificates
