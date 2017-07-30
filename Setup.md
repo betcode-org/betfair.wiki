@@ -16,6 +16,7 @@ Application keys are required from [betfair](http://docs.developer.betfair.com/d
 
 ```bash
 export username = "appkey"
+# export username = "appkey"
 ```
 
 ```bash
