@@ -18,5 +18,9 @@ Application keys are required from [betfair](http://docs.developer.betfair.com/d
 export username = "appkey"
 ```
 
+```bash
+export usernamepassword = 'password'
+```
+
 ## Certificates
 Certificate files are also required from [betfair](http://docs.developer.betfair.com/docs/display/1smk3cen4v3lu3yomq5qye0ni/Non-Interactive+%28bot%29+login), the directory can be provided to the client or they need to be placed in /certs.
